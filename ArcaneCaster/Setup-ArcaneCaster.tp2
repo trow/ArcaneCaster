@@ -3,7 +3,7 @@ AUTHOR ~q0102030201q~
 
 README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
 
-VERSION ~v1.32~
+VERSION ~v1.36~
 
 AUTO_EVAL_STRINGS
 
@@ -78,209 +78,243 @@ COPY ~ArcaneCaster/spells/arcb2.spl~      ~override/arcb2.spl~
 
 //1环//
 
-COPY ~ArcaneCaster/spells/spwi#11a.spl~      ~override/spwi#11a.spl~
+COPY ~ArcaneCaster/spells/spwi#a11.spl~      ~override/spwi#a11.spl~
 SAY NAME1 @90101
 SAY UNIDENTIFIED_DESC @90111
 
-
-COPY ~ArcaneCaster/spells/spwi#111.spl~      ~override/spwi#111.spl~
-SAY NAME1 @90102
-SAY UNIDENTIFIED_DESC @90112
-
-COPY ~ArcaneCaster/spells/spwi#112.spl~      ~override/spwi#112.spl~
-SAY NAME1 @90103
-SAY UNIDENTIFIED_DESC @90113
-
-COPY ~ArcaneCaster/spells/spwi#11b.spl~      ~override/spwi#11b.spl~
+COPY ~ArcaneCaster/spells/spwi#a12.spl~      ~override/spwi#a12.spl~
 SAY NAME1 @93101
 SAY UNIDENTIFIED_DESC @93111
 
+COPY ~ArcaneCaster/spells/spwi#a13.spl~      ~override/spwi#a13.spl~
+SAY NAME1 @90103
+SAY UNIDENTIFIED_DESC @90113
+
+COPY ~ArcaneCaster/spells/spwi#a14.spl~      ~override/spwi#a14.spl~
+SAY NAME1 @90104
+SAY UNIDENTIFIED_DESC @90114
+
+COPY ~ArcaneCaster/spells/spwi#a15.spl~      ~override/spwi#a15.spl~
+SAY NAME1 @90105
+SAY UNIDENTIFIED_DESC @90105
+
 //2环//
 
-COPY ~ArcaneCaster/spells/spwi#21a.spl~      ~override/spwi#21a.spl~
+COPY ~ArcaneCaster/spells/spwi#a21.spl~      ~override/spwi#a21.spl~
 SAY NAME1 @90201
 SAY UNIDENTIFIED_DESC @90211
 
-COPY ~ArcaneCaster/spells/spwi#222.spl~      ~override/spwi#222.spl~
-SAY NAME1 @90202
-SAY UNIDENTIFIED_DESC @90212
-
-COPY ~ArcaneCaster/spells/spwi#21b.spl~      ~override/spwi#21b.spl~
+COPY ~ArcaneCaster/spells/spwi#a22.spl~      ~override/spwi#a22.spl~
 SAY NAME1 @93201
 SAY UNIDENTIFIED_DESC @93211
 
+COPY ~ArcaneCaster/spells/spwi#a23.spl~      ~override/spwi#a23.spl~
+SAY NAME1 @90203
+SAY UNIDENTIFIED_DESC @90213
+
+COPY ~ArcaneCaster/spells/spwi#a24.spl~      ~override/spwi#a24.spl~
+SAY NAME1 @90204
+SAY UNIDENTIFIED_DESC @90214
+
 //3环//
 
-COPY ~ArcaneCaster/spells/spwi#31a.spl~      ~override/spwi#31a.spl~
+COPY ~ArcaneCaster/spells/spwi#a31.spl~      ~override/spwi#a31.spl~
 SAY NAME1 @90301
 SAY UNIDENTIFIED_DESC @90311
 
-
-COPY ~ArcaneCaster/spells/spwi#31b.spl~      ~override/spwi#31b.spl~
+COPY ~ArcaneCaster/spells/spwi#a32.spl~      ~override/spwi#a32.spl~
 SAY NAME1 @93301
 SAY UNIDENTIFIED_DESC @93311
 
 //4环//
 
-COPY ~ArcaneCaster/spells/spwi#41a.spl~      ~override/spwi#41a.spl~
+COPY ~ArcaneCaster/spells/spwi#a41.spl~      ~override/spwi#a41.spl~
 SAY NAME1 @90401
 SAY UNIDENTIFIED_DESC @90411
 
-
-COPY ~ArcaneCaster/spells/spwi#444.spl~      ~override/spwi#444.spl~
-SAY NAME1 @90402
-SAY UNIDENTIFIED_DESC @90412
-
-
-COPY ~ArcaneCaster/spells/spwi#445.spl~      ~override/spwi#445.spl~
+COPY ~ArcaneCaster/spells/spwi#a43.spl~      ~override/spwi#a43.spl~
 SAY NAME1 @90403
 SAY UNIDENTIFIED_DESC @90413
 
-
-COPY ~ArcaneCaster/spells/spwi#404.spl~      ~override/spwi#404.spl~
+COPY ~ArcaneCaster/spells/spwi#a44.spl~      ~override/spwi#a44.spl~
 SAY NAME1 @90404
 SAY UNIDENTIFIED_DESC @90414
 
-COPY ~ArcaneCaster/spells/spwi#405.spl~      ~override/spwi#405.spl~
+COPY ~ArcaneCaster/spells/spwi#a45.spl~      ~override/spwi#a45.spl~
 SAY NAME1 @90405
 SAY UNIDENTIFIED_DESC @90415
 
+COPY ~ArcaneCaster/spells/spwi#a46.spl~      ~override/spwi#a46.spl~
 
 //5环//
 
-COPY ~ArcaneCaster/spells/spwi#51a.spl~      ~override/spwi#51a.spl~
+COPY ~ArcaneCaster/spells/spwi#a51.spl~      ~override/spwi#a51.spl~
 SAY NAME1 @90501
 SAY UNIDENTIFIED_DESC @90511
 
-COPY ~ArcaneCaster/spells/spwi#555.spl~      ~override/spwi#555.spl~
-SAY NAME1 @90502
-SAY UNIDENTIFIED_DESC @90512
-
-COPY ~ArcaneCaster/spells/spwi#591.spl~      ~override/spwi#591.spl~
+COPY ~ArcaneCaster/spells/spwi#a53.spl~      ~override/spwi#a53.spl~
 SAY NAME1 @90503
 SAY UNIDENTIFIED_DESC @90513
 
-COPY ~ArcaneCaster/spells/spwi#592.spl~      ~override/spwi#592.spl~
+COPY ~ArcaneCaster/spells/spwi#a54.spl~      ~override/spwi#a54.spl~
 SAY NAME1 @90504
 SAY UNIDENTIFIED_DESC @90514
 
-COPY ~ArcaneCaster/spells/spwi#593.spl~      ~override/spwi#593.spl~
+COPY ~ArcaneCaster/spells/spwi#a55.spl~      ~override/spwi#a55.spl~
 SAY NAME1 @90505
 SAY UNIDENTIFIED_DESC @90515
 
-COPY ~ArcaneCaster/spells/spwi#594.spl~      ~override/spwi#594.spl~
+COPY ~ArcaneCaster/spells/spwi#a56.spl~      ~override/spwi#a56.spl~
 SAY NAME1 @90506
 SAY UNIDENTIFIED_DESC @90516
 
-COPY ~ArcaneCaster/spells/spwi#595.spl~      ~override/spwi#595.spl~
+COPY ~ArcaneCaster/spells/spwi#a57.spl~      ~override/spwi#a57.spl~
 SAY NAME1 @90507
 SAY UNIDENTIFIED_DESC @90517
 
+COPY ~ArcaneCaster/spells/spwi#a58.spl~      ~override/spwi#a58.spl~
+SAY NAME1 @90508
+SAY UNIDENTIFIED_DESC @90518
+
 //6环//
 
-COPY ~ArcaneCaster/spells/spwi#61a.spl~      ~override/spwi#61a.spl~
+COPY ~ArcaneCaster/spells/spwi#a61.spl~      ~override/spwi#a61.spl~
 SAY NAME1 @90601
 SAY UNIDENTIFIED_DESC @90611
 
+COPY ~ArcaneCaster/spells/spwi#a63.spl~      ~override/spwi#a63.spl~
+SAY NAME1 @90603
+SAY UNIDENTIFIED_DESC @90613
+
+COPY ~ArcaneCaster/spells/spwi#a64.spl~      ~override/spwi#a64.spl~
+SAY NAME1 @90604
+SAY UNIDENTIFIED_DESC @90614
+
+COPY ~ArcaneCaster/spells/spwi#a65.spl~      ~override/spwi#a65.spl~
 
 //7环//
 
-COPY ~ArcaneCaster/spells/spwi#71a.spl~      ~override/spwi#71a.spl~
+COPY ~ArcaneCaster/spells/spwi#a71.spl~      ~override/spwi#a71.spl~
 SAY NAME1 @90701
 SAY UNIDENTIFIED_DESC @90711
 
+COPY ~ArcaneCaster/spells/spwi#a73.spl~      ~override/spwi#a73.spl~
+SAY NAME1 @90703
+SAY UNIDENTIFIED_DESC @90713
 
-COPY ~ArcaneCaster/spells/spwi#777.spl~      ~override/spwi#777.spl~
-SAY NAME1 @90702
-SAY UNIDENTIFIED_DESC @90712
+COPY ~ArcaneCaster/spells/spwi#a74.spl~      ~override/spwi#a74.spl~
+SAY NAME1 @90704
+SAY UNIDENTIFIED_DESC @90714
 
+COPY ~ArcaneCaster/spells/spwi#a75.spl~      ~override/spwi#a75.spl~
+SAY NAME1 @90705
+SAY UNIDENTIFIED_DESC @90705
 
 //8环//
 
-COPY ~ArcaneCaster/spells/spwi#81a.spl~      ~override/spwi#81a.spl~
+COPY ~ArcaneCaster/spells/spwi#a81.spl~      ~override/spwi#a81.spl~
 SAY NAME1 @90801
 SAY UNIDENTIFIED_DESC @90811
 
-COPY ~ArcaneCaster/spells/spwi#887.spl~      ~override/spwi#887.spl~
-SAY NAME1 @90802
-SAY UNIDENTIFIED_DESC @90812
-
-
-COPY ~ArcaneCaster/spells/spwi#81b.spl~      ~override/spwi#81b.spl~
+COPY ~ArcaneCaster/spells/spwi#a82.spl~      ~override/spwi#a82.spl~
 SAY NAME1 @93801
 SAY UNIDENTIFIED_DESC @93811
 
-COPY ~ArcaneCaster/spells/spwi#888.spl~      ~override/spwi#888.spl~
-SAY NAME1 @93802
-SAY UNIDENTIFIED_DESC @93812
+COPY ~ArcaneCaster/spells/spwi#a83.spl~      ~override/spwi#a83.spl~
+SAY NAME1 @90803
+SAY UNIDENTIFIED_DESC @90813
 
-COPY ~ArcaneCaster/spells/spwi#889.spl~      ~override/spwi#889.spl~
-SAY NAME1 @93803
-SAY UNIDENTIFIED_DESC @93813
+COPY ~ArcaneCaster/spells/spwi#a84.spl~      ~override/spwi#a84.spl~
+SAY NAME1 @93804
+SAY UNIDENTIFIED_DESC @93814
 
+COPY ~ArcaneCaster/spells/spwi#a85.spl~      ~override/spwi#a85.spl~
+SAY NAME1 @93805
+SAY UNIDENTIFIED_DESC @93815
 
 //9环//
 
-COPY ~ArcaneCaster/spells/spwi#91a.spl~      ~override/spwi#91a.spl~
+COPY ~ArcaneCaster/spells/spwi#a91.spl~      ~override/spwi#a91.spl~
 SAY NAME1 @90901
 SAY UNIDENTIFIED_DESC @90911
 
-COPY ~ArcaneCaster/spells/spwi#91b.spl~      ~override/spwi#91b.spl~
-SAY NAME1 @90902
-SAY UNIDENTIFIED_DESC @90912
-
-
-COPY ~ArcaneCaster/spells/spwi#990.spl~      ~override/spwi#990.spl~
-SAY NAME1 @93901
-SAY UNIDENTIFIED_DESC @93911
-
-COPY ~ArcaneCaster/spells/spwi#991.spl~      ~override/spwi#991.spl~
+COPY ~ArcaneCaster/spells/spwi#a92.spl~      ~override/spwi#a92.spl~
 SAY NAME1 @93902
 SAY UNIDENTIFIED_DESC @93912
 
-COPY ~ArcaneCaster/spells/spwi#992.spl~      ~override/spwi#992.spl~
-
-COPY ~ArcaneCaster/spells/spwi#993.spl~      ~override/spwi#993.spl~
+COPY ~ArcaneCaster/spells/spwi#a93.spl~      ~override/spwi#a93.spl~
 SAY NAME1 @93903
 SAY UNIDENTIFIED_DESC @93913
 
-COPY ~ArcaneCaster/spells/spwi#994.spl~      ~override/spwi#994.spl~
+COPY ~ArcaneCaster/spells/spwi#a94.spl~      ~override/spwi#a94.spl~
 SAY NAME1 @93904
 SAY UNIDENTIFIED_DESC @93914
 
-COPY ~ArcaneCaster/spells/spwi#995.spl~      ~override/spwi#995.spl~
-SAY NAME1 @93905
-SAY UNIDENTIFIED_DESC @93915
+COPY ~ArcaneCaster/spells/spwi#a95.spl~      ~override/spwi#a95.spl~
 
-COPY ~ArcaneCaster/spells/spwi#996.spl~      ~override/spwi#996.spl~
+COPY ~ArcaneCaster/spells/spwi#a96.spl~      ~override/spwi#a96.spl~
 SAY NAME1 @93906
 SAY UNIDENTIFIED_DESC @93916
- 
-COPY ~ArcaneCaster/spells/spwi#997.spl~      ~override/spwi#997.spl~
+
+COPY ~ArcaneCaster/spells/spwi#a97.spl~      ~override/spwi#a97.spl~
 SAY NAME1 @93907
 SAY UNIDENTIFIED_DESC @93917
 
-COPY ~ArcaneCaster/spells/spwi#998.spl~      ~override/spwi#998.spl~
+COPY ~ArcaneCaster/spells/spwi#a98.spl~      ~override/spwi#a98.spl~
+SAY NAME1 @93908
+SAY UNIDENTIFIED_DESC @93918
 
-COPY ~ArcaneCaster/items/arc591.itm~       ~override/arc591.itm~
+COPY ~ArcaneCaster/spells/spwi#a99.spl~      ~override/spwi#a99.spl~
+SAY NAME1 @93909
+SAY UNIDENTIFIED_DESC @93919
+ 
+COPY ~ArcaneCaster/spells/spwi#g91.spl~      ~override/spwi#g91.spl~
+SAY NAME1 @93910
+SAY UNIDENTIFIED_DESC @93920
 
-COPY ~ArcaneCaster/items/arc592.itm~       ~override/arc592.itm~
+COPY ~ArcaneCaster/spells/spwi#g92.spl~      ~override/spwi#g92.spl~
 
-COPY ~ArcaneCaster/items/arc593.itm~       ~override/arc593.itm~
+COPY ~ArcaneCaster/items/arc#a10.itm~       ~override/arc#a10.itm~
+SAY NAME1 @90104
+SAY UNIDENTIFIED_DESC @90114
 
-COPY ~ArcaneCaster/items/arc594.itm~       ~override/arc594.itm~
+COPY ~ArcaneCaster/items/arc#a11.itm~       ~override/arc#a11.itm~
+SAY NAME1 @90104
+SAY UNIDENTIFIED_DESC @90114
 
-COPY ~ArcaneCaster/items/arc595.itm~       ~override/arc595.itm~
+COPY ~ArcaneCaster/items/arc#a12.itm~       ~override/arc#a12.itm~
+SAY NAME1 @90104
+SAY UNIDENTIFIED_DESC @90114
 
-COPY ~ArcaneCaster/items/arc94a.itm~       ~override/arc94a.itm~
+COPY ~ArcaneCaster/items/arc#a13.itm~       ~override/arc#a13.itm~
+SAY NAME1 @90704
+SAY UNIDENTIFIED_DESC @90714
 
-COPY ~ArcaneCaster/items/arc95a.itm~       ~override/arc95a.itm~
+COPY ~ArcaneCaster/items/arc#a14.itm~       ~override/arc#a14.itm~
+SAY NAME1 @90704
+SAY UNIDENTIFIED_DESC @90714
 
-COPY ~ArcaneCaster/items/arc96a.itm~       ~override/arc96a.itm~
+COPY ~ArcaneCaster/items/arc#a15.itm~       ~override/arc#a15.itm~
+SAY NAME1 @90704
+SAY UNIDENTIFIED_DESC @90714
 
-COPY ~ArcaneCaster/items/arc97a.itm~       ~override/arc97a.itm~
+COPY ~ArcaneCaster/items/arc#a54.itm~       ~override/arc#a54.itm~
 
+COPY ~ArcaneCaster/items/arc#a55.itm~       ~override/arc#a55.itm~
 
+COPY ~ArcaneCaster/items/arc#a56.itm~       ~override/arc#a56.itm~
+
+COPY ~ArcaneCaster/items/arc#a57.itm~       ~override/arc#a57.itm~
+
+COPY ~ArcaneCaster/items/arc#a58.itm~       ~override/arc#a58.itm~
+
+COPY ~ArcaneCaster/items/arc#a97.itm~       ~override/arc#a97.itm~
+
+COPY ~ArcaneCaster/items/arc#a98.itm~       ~override/arc#a98.itm~
+
+COPY ~ArcaneCaster/items/arc#a99.itm~       ~override/arc#a99.itm~
+
+COPY ~ArcaneCaster/items/arc#g91.itm~       ~override/arc#g91.itm~
 
 //奥能技艺//
 
@@ -342,7 +376,7 @@ COPY ~ArcaneCaster/spells/arcg9.spl~      ~override/arcg9.spl~
 SAY NAME1 @92909
 SAY UNIDENTIFIED_DESC @92919
 
-COPY ~ArcaneCaster/spells/spin#999.spl~      ~override/spin#999.spl~
+COPY ~ArcaneCaster/spells/spin#a99.spl~      ~override/spin#a99.spl~
 SAY NAME1 @93909
 SAY UNIDENTIFIED_DESC @93919
 
